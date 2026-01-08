@@ -1,0 +1,16 @@
+#!/bin/sh
+# swww configuration script
+# Converted from hyprpaper config
+
+# Initialize swww daemon if not already running
+swww init
+
+# Set wallpapers for each monitor
+# Primary monitor (eDP-1) - laptop display
+swww img -o eDP-1 /home/dense/Pictures/Wallpaper/astroII.png
+
+# Optional: Add transition effects
+# swww img -o eDP-1 --transition-type wipe --transition-duration 2 /home/dense/Pictures/Wallpaper/astroII.png
+
+# Note: swww doesn't have a built-in splash feature like hyprpaper
+# If you need splash text, consider using other tools like swaybg or custom scripts
